@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
     "pyvista[jupyter] >= 0.43.0,<1",
-    "websockets >= 12.0,< 18",
+    "websockets >= 12.0",
     "trame-router >= 2.3.0,<3"
 ]
 
