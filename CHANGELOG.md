@@ -546,6 +546,13 @@ This project uses [towncrier](https://towncrier.readthedocs.io/) and the changes
 
 <!-- towncrier release notes start -->
 
+## [0.14.2](https://github.com/ansys/ansys-tools-visualization-interface/releases/tag/v0.14.2) - November 30, 2026
+
+
+### Maintenance
+
+- Chore: remove upper bound on websockets dependency [#649](https://github.com/ansys/ansys-tools-visualization-interface/pull/649)
+
 ## [0.14.1](https://github.com/ansys/ansys-tools-visualization-interface/releases/tag/v0.14.1) - September 25, 2026
 
 
